@@ -1,0 +1,16 @@
+{
+  "source": "polyhaven",
+  "asset_id": "belfast_sunset_puresky",
+  "license": "CC0",
+  "api_url": "https://api.polyhaven.com/files/belfast_sunset_puresky",
+  "variants": {
+    "2k:hdr": {
+      "resolution": "2k",
+      "format": "hdr",
+      "primary_rel": "belfast_sunset_puresky_2k.hdr",
+      "rel_files": {
+        "hdri": "belfast_sunset_puresky_2k.hdr"
+      }
+    }
+  }
+}

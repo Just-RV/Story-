@@ -1,0 +1,51 @@
+{
+  "views_png": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\views_front_34.png",
+  "eye_cells": [
+    {
+      "label": "EYE: open",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\eye_0.png"
+    },
+    {
+      "label": "EYE: blink",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\eye_1.png"
+    },
+    {
+      "label": "EYE: happy-arc",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\eye_2.png"
+    },
+    {
+      "label": "EYE: angry",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\eye_3.png"
+    },
+    {
+      "label": "EYE: wide",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\eye_4.png"
+    }
+  ],
+  "mouth_cells": [
+    {
+      "label": "MOUTH: closed",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\mouth_0.png"
+    },
+    {
+      "label": "MOUTH: A",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\mouth_1.png"
+    },
+    {
+      "label": "MOUTH: E",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\mouth_2.png"
+    },
+    {
+      "label": "MOUTH: O",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\mouth_3.png"
+    },
+    {
+      "label": "MOUTH: M/B",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\mouth_4.png"
+    },
+    {
+      "label": "MOUTH: smile",
+      "path": "D:\\Clipping\\Blender story\\build\\step_a_tmp\\mouth_5.png"
+    }
+  ]
+}

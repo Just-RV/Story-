@@ -1,0 +1,313 @@
+{
+  "character": "stanford",
+  "resolution": [
+    1024,
+    1024
+  ],
+  "ortho_scale": 2.05,
+  "cam_center_z": 0.88,
+  "ground_offset_frac": 0.07073,
+  "angles": [
+    "front",
+    "three_quarter"
+  ],
+  "expressions": [
+    "neutral",
+    "talking",
+    "talking_E",
+    "talking_O",
+    "talking_MB",
+    "smiling",
+    "happy",
+    "surprised",
+    "angry",
+    "blink"
+  ],
+  "gestures": [
+    "wave",
+    "point",
+    "point_l",
+    "shrug",
+    "arms_up",
+    "hand_on_chest",
+    "nod"
+  ],
+  "idle_frames": 4,
+  "walk_frames": 6,
+  "sprite_count": 54,
+  "bake_seconds": 36.06,
+  "sec_per_sprite": 0.668,
+  "sprites": [
+    {
+      "angle": "front",
+      "state": "neutral",
+      "file": "front/neutral.png"
+    },
+    {
+      "angle": "front",
+      "state": "talking",
+      "file": "front/talking.png"
+    },
+    {
+      "angle": "front",
+      "state": "talking_E",
+      "file": "front/talking_E.png"
+    },
+    {
+      "angle": "front",
+      "state": "talking_O",
+      "file": "front/talking_O.png"
+    },
+    {
+      "angle": "front",
+      "state": "talking_MB",
+      "file": "front/talking_MB.png"
+    },
+    {
+      "angle": "front",
+      "state": "smiling",
+      "file": "front/smiling.png"
+    },
+    {
+      "angle": "front",
+      "state": "happy",
+      "file": "front/happy.png"
+    },
+    {
+      "angle": "front",
+      "state": "surprised",
+      "file": "front/surprised.png"
+    },
+    {
+      "angle": "front",
+      "state": "angry",
+      "file": "front/angry.png"
+    },
+    {
+      "angle": "front",
+      "state": "blink",
+      "file": "front/blink.png"
+    },
+    {
+      "angle": "front",
+      "state": "wave",
+      "file": "front/wave.png"
+    },
+    {
+      "angle": "front",
+      "state": "point",
+      "file": "front/point.png"
+    },
+    {
+      "angle": "front",
+      "state": "point_l",
+      "file": "front/point_l.png"
+    },
+    {
+      "angle": "front",
+      "state": "shrug",
+      "file": "front/shrug.png"
+    },
+    {
+      "angle": "front",
+      "state": "arms_up",
+      "file": "front/arms_up.png"
+    },
+    {
+      "angle": "front",
+      "state": "hand_on_chest",
+      "file": "front/hand_on_chest.png"
+    },
+    {
+      "angle": "front",
+      "state": "nod",
+      "file": "front/nod.png"
+    },
+    {
+      "angle": "front",
+      "state": "idle_00",
+      "file": "front/idle_00.png"
+    },
+    {
+      "angle": "front",
+      "state": "idle_01",
+      "file": "front/idle_01.png"
+    },
+    {
+      "angle": "front",
+      "state": "idle_02",
+      "file": "front/idle_02.png"
+    },
+    {
+      "angle": "front",
+      "state": "idle_03",
+      "file": "front/idle_03.png"
+    },
+    {
+      "angle": "front",
+      "state": "walk_00",
+      "file": "front/walk_00.png"
+    },
+    {
+      "angle": "front",
+      "state": "walk_01",
+      "file": "front/walk_01.png"
+    },
+    {
+      "angle": "front",
+      "state": "walk_02",
+      "file": "front/walk_02.png"
+    },
+    {
+      "angle": "front",
+      "state": "walk_03",
+      "file": "front/walk_03.png"
+    },
+    {
+      "angle": "front",
+      "state": "walk_04",
+      "file": "front/walk_04.png"
+    },
+    {
+      "angle": "front",
+      "state": "walk_05",
+      "file": "front/walk_05.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "neutral",
+      "file": "three_quarter/neutral.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "talking",
+      "file": "three_quarter/talking.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "talking_E",
+      "file": "three_quarter/talking_E.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "talking_O",
+      "file": "three_quarter/talking_O.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "talking_MB",
+      "file": "three_quarter/talking_MB.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "smiling",
+      "file": "three_quarter/smiling.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "happy",
+      "file": "three_quarter/happy.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "surprised",
+      "file": "three_quarter/surprised.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "angry",
+      "file": "three_quarter/angry.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "blink",
+      "file": "three_quarter/blink.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "wave",
+      "file": "three_quarter/wave.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "point",
+      "file": "three_quarter/point.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "point_l",
+      "file": "three_quarter/point_l.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "shrug",
+      "file": "three_quarter/shrug.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "arms_up",
+      "file": "three_quarter/arms_up.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "hand_on_chest",
+      "file": "three_quarter/hand_on_chest.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "nod",
+      "file": "three_quarter/nod.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "idle_00",
+      "file": "three_quarter/idle_00.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "idle_01",
+      "file": "three_quarter/idle_01.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "idle_02",
+      "file": "three_quarter/idle_02.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "idle_03",
+      "file": "three_quarter/idle_03.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "walk_00",
+      "file": "three_quarter/walk_00.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "walk_01",
+      "file": "three_quarter/walk_01.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "walk_02",
+      "file": "three_quarter/walk_02.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "walk_03",
+      "file": "three_quarter/walk_03.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "walk_04",
+      "file": "three_quarter/walk_04.png"
+    },
+    {
+      "angle": "three_quarter",
+      "state": "walk_05",
+      "file": "three_quarter/walk_05.png"
+    }
+  ],
+  "supersample": 2
+}

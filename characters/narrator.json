@@ -1,0 +1,33 @@
+{
+  "name": "narrator",
+  "skin_color": "#F6C29D",
+  "blush_color": "#EE8278",
+  "outfit": {
+    "style": "jacket",
+    "shirt_color": "#F5E9D3",
+    "jacket_color": "#DF8330",
+    "pants_color": "#374B68",
+    "shoes_color": "#4C3122",
+    "sole_color": "#261A15",
+    "belt_color": "#3B261B",
+    "buckle_color": "#F5C44E",
+    "gloves_color": "#F6C29D"
+  },
+  "hair": {
+    "style": "tuft",
+    "color": "#4B3022"
+  },
+  "hat": {
+    "type": "cap",
+    "color": "#2C4159",
+    "accent": "#DE5947"
+  },
+  "scarf": false,
+  "headband": false,
+  "proportions": {
+    "height": 1.50,
+    "head_ratio": 0.40,
+    "chub": 1.0
+  },
+  "outline_thickness": 0.0085
+}

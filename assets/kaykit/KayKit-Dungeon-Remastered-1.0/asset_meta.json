@@ -1,0 +1,23 @@
+{
+  "source": "kaykit",
+  "asset_id": "KayKit-Dungeon-Remastered-1.0",
+  "license": "CC0",
+  "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+  "subsets": {
+    "fbc775358774": {
+      "meshes": [
+        "addons/kaykit_dungeon_remastered/Assets/gltf/crates_stacked.gltf.glb",
+        "addons/kaykit_dungeon_remastered/Assets/gltf/box_large.gltf.glb",
+        "addons/kaykit_dungeon_remastered/Assets/gltf/box_small.gltf.glb",
+        "addons/kaykit_dungeon_remastered/Assets/gltf/barrel_large.gltf.glb"
+      ],
+      "rel_files": {
+        "license": "LICENSE.txt",
+        "crates_stacked.gltf.glb": "addons/kaykit_dungeon_remastered/Assets/gltf/crates_stacked.gltf.glb",
+        "box_large.gltf.glb": "addons/kaykit_dungeon_remastered/Assets/gltf/box_large.gltf.glb",
+        "box_small.gltf.glb": "addons/kaykit_dungeon_remastered/Assets/gltf/box_small.gltf.glb",
+        "barrel_large.gltf.glb": "addons/kaykit_dungeon_remastered/Assets/gltf/barrel_large.gltf.glb"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "source": "ambientcg",
+  "asset_id": "Planks037A",
+  "license": "CC0",
+  "api_url": "https://ambientcg.com/view?id=Planks037A",
+  "variants": {
+    "2K-JPG": {
+      "resolution": "2K-JPG",
+      "primary_rel": "2K-JPG/Planks037A_2K-JPG_Color.jpg",
+      "rel_files": {
+        "extra:Planks037A.png": "2K-JPG/Planks037A.png",
+        "extra:Planks037A_2K-JPG.blend": "2K-JPG/Planks037A_2K-JPG.blend",
+        "extra:Planks037A_2K-JPG.mtlx": "2K-JPG/Planks037A_2K-JPG.mtlx",
+        "extra:Planks037A_2K-JPG.tres": "2K-JPG/Planks037A_2K-JPG.tres",
+        "extra:Planks037A_2K-JPG.usdc": "2K-JPG/Planks037A_2K-JPG.usdc",
+        "ao": "2K-JPG/Planks037A_2K-JPG_AmbientOcclusion.jpg",
+        "color": "2K-JPG/Planks037A_2K-JPG_Color.jpg",
+        "displacement": "2K-JPG/Planks037A_2K-JPG_Displacement.jpg",
+        "metalness": "2K-JPG/Planks037A_2K-JPG_Metalness.jpg",
+        "extra:Planks037A_2K-JPG_NormalDX.jpg": "2K-JPG/Planks037A_2K-JPG_NormalDX.jpg",
+        "normal": "2K-JPG/Planks037A_2K-JPG_NormalGL.jpg",
+        "roughness": "2K-JPG/Planks037A_2K-JPG_Roughness.jpg"
+      }
+    }
+  }
+}

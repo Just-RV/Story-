@@ -1,0 +1,19 @@
+{
+  "source": "polyhaven",
+  "asset_id": "boulder_01",
+  "license": "CC0",
+  "api_url": "https://api.polyhaven.com/files/boulder_01",
+  "variants": {
+    "2k:blend": {
+      "resolution": "2k",
+      "format": "blend",
+      "primary_rel": "boulder_01_2k.blend",
+      "rel_files": {
+        "main": "boulder_01_2k.blend",
+        "include:textures/boulder_01_nor_gl_2k.exr": "textures/boulder_01_nor_gl_2k.exr",
+        "include:textures/boulder_01_diff_2k.jpg": "textures/boulder_01_diff_2k.jpg",
+        "include:textures/boulder_01_rough_2k.exr": "textures/boulder_01_rough_2k.exr"
+      }
+    }
+  }
+}

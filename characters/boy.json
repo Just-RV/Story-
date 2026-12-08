@@ -1,0 +1,41 @@
+{
+  "name": "boy",
+  "skin_color": "#FAD0B4",
+  "ear_inner_color": "#E5A082",
+  "blush_color": "#F59886",
+  "blush_marks_color": "#DE6A58",
+  "bindi": "#E63329",
+  "earring": {
+    "side": "L",
+    "color": "#1A161D"
+  },
+  "eye_iris_color": "#5C3522",
+  "eye_iris_light": "#945D3E",
+  "outfit": {
+    "style": "collared_shirt",
+    "shirt_color": "#F7FBF9",
+    "plaid_stripe": "#5CBDB3",
+    "plaid_cross": "#3B9C93",
+    "plaid_scale": 4.2,
+    "jacket_color": "#5CBDB3",
+    "pants_color": "#2E3A4E",
+    "shoes_color": "#2E3A4E",
+    "sole_color": "#EDF1F6",
+    "belt_color": "#232A36",
+    "buckle_color": "#CBD5E1",
+    "gloves_color": "#FAD0B4"
+  },
+  "hair": {
+    "style": "spiky_tousled",
+    "color": "#262529"
+  },
+  "hat": false,
+  "scarf": false,
+  "headband": false,
+  "proportions": {
+    "height": 1.50,
+    "head_ratio": 0.40,
+    "chub": 1.0
+  },
+  "outline_thickness": 0.0085
+}

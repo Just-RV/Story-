@@ -1,0 +1,33 @@
+{
+  "name": "stanford",
+  "skin_color": "#F2BC95",
+  "blush_color": "#E67B75",
+  "outfit": {
+    "style": "vest",
+    "shirt_color": "#EFE3CB",
+    "jacket_color": "#3E65B0",
+    "pants_color": "#2D3545",
+    "shoes_color": "#35241D",
+    "sole_color": "#1E1614",
+    "belt_color": "#2A1C16",
+    "buckle_color": "#F5C44E",
+    "gloves_color": "#F2BC95"
+  },
+  "hair": {
+    "style": "side_part",
+    "color": "#453732"
+  },
+  "hat": {
+    "type": "tophat",
+    "color": "#232834",
+    "accent": "#E8B243"
+  },
+  "scarf": "#DF5342",
+  "headband": false,
+  "proportions": {
+    "height": 1.52,
+    "head_ratio": 0.40,
+    "chub": 1.02
+  },
+  "outline_thickness": 0.0085
+}

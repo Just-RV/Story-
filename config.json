@@ -1,0 +1,17 @@
+{
+  "project_root": "D:\\Clipping\\Blender story",
+  "blender_path": "D:\\Programs\\Blender\\blender.exe",
+  "ffmpeg_path": "ffmpeg",
+  "engine": "BLENDER_EEVEE",
+  "render_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_backend": "VULKAN",
+  "fps": 30,
+  "preview": {
+    "resolution": [540, 960],
+    "samples": 16
+  },
+  "full": {
+    "resolution": [1080, 1920],
+    "samples": 48
+  }
+}

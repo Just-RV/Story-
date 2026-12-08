@@ -1,0 +1,25 @@
+{
+  "source": "kaykit",
+  "asset_id": "KayKit-Medieval-Hexagon-Pack-1.0",
+  "license": "CC0",
+  "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+  "subsets": {
+    "4955187502ee": {
+      "meshes": [
+        "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_A.gltf",
+        "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_C.gltf",
+        "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_E.gltf"
+      ],
+      "rel_files": {
+        "license": "LICENSE.txt",
+        "rock_single_A.gltf": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_A.gltf",
+        "dep:addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_A.bin": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_A.bin",
+        "dep:addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hexagons_medieval.png": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hexagons_medieval.png",
+        "rock_single_C.gltf": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_C.gltf",
+        "dep:addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_C.bin": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_C.bin",
+        "rock_single_E.gltf": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_E.gltf",
+        "dep:addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_E.bin": "addons/kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_E.bin"
+      }
+    }
+  }
+}

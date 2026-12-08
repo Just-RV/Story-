@@ -1,0 +1,20 @@
+{
+  "source": "polyhaven",
+  "asset_id": "bicolour_gravel",
+  "license": "CC0",
+  "api_url": "https://api.polyhaven.com/files/bicolour_gravel",
+  "variants": {
+    "2k:textures": {
+      "resolution": "2k",
+      "format": "textures",
+      "primary_rel": "textures/bicolour_gravel_diff_2k.jpg",
+      "rel_files": {
+        "color": "textures/bicolour_gravel_diff_2k.jpg",
+        "normal": "textures/bicolour_gravel_nor_gl_2k.jpg",
+        "roughness": "textures/bicolour_gravel_rough_2k.jpg",
+        "displacement": "textures/bicolour_gravel_disp_2k.jpg",
+        "ao": "textures/bicolour_gravel_ao_2k.jpg"
+      }
+    }
+  }
+}
